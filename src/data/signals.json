@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "advisories": {
+    "OM": {
+      "level": 3,
+      "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+      "date": "2026-12-10"
+    },
     "BB": {
       "level": 2,
       "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
@@ -94,11 +99,6 @@
     "LB": {
       "level": 4,
       "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html",
-      "date": "2026-10-22"
-    },
-    "OM": {
-      "level": 3,
-      "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
       "date": "2026-10-22"
     },
     "SA": {
